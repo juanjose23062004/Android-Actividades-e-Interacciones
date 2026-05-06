@@ -25,3 +25,5 @@ dependencyResolutionManagement {
 rootProject.name = "ComunicacionActivi"
 include(":app")
 include(":developer")
+include(":persona")
+include(":eje3")
